@@ -1,0 +1,273 @@
+/* ===================================================
+   HOW TO USE SECTION — Premium Full-Width Design
+   =================================================== */
+
+.how-to-use-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--bg-900);
+  padding: 80px 0 90px;
+  border-top: 1px solid var(--stroke);
+}
+
+/* Ambient background glows */
+.htu-bg-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  filter: blur(120px);
+  opacity: 0.07;
+}
+
+.htu-bg-glow--left {
+  background: var(--accent-primary);
+  top: -100px;
+  left: -200px;
+}
+
+.htu-bg-glow--right {
+  background: #7c3aed;
+  bottom: -100px;
+  right: -200px;
+}
+
+/* Inner container */
+.htu-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ---- Header ---- */
+.htu-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.htu-label {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+  background: var(--accent-primary-80);
+  padding: 5px 16px;
+  border-radius: 100px;
+  border: 1px solid var(--accent-primary);
+  margin-bottom: 20px;
+  opacity: 0;
+  animation: htuFadeUp 0.5s ease 0.1s forwards;
+}
+
+.htu-title {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  margin: 0 0 14px;
+  opacity: 0;
+  animation: htuFadeUp 0.5s ease 0.2s forwards;
+}
+
+.htu-subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.6;
+  opacity: 0;
+  animation: htuFadeUp 0.5s ease 0.3s forwards;
+}
+
+/* ---- Steps Grid ---- */
+.htu-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0;
+  position: relative;
+}
+
+/* ---- Individual Step Card ---- */
+.htu-step-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 36px 32px;
+  border: 1px solid var(--stroke);
+  border-right: none;
+  background: var(--bg-800);
+  transition: background 0.3s ease, border-color 0.3s ease;
+  cursor: default;
+
+  opacity: 0;
+  transform: translateY(30px);
+  animation: htuFadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: calc(0.35s + var(--step-index) * 0.12s);
+}
+
+.htu-step-card:last-child {
+  border-right: 1px solid var(--stroke);
+}
+
+.htu-step-card:hover {
+  background: var(--bg-700);
+  border-color: var(--accent-primary);
+  z-index: 2;
+}
+
+.htu-step-card:hover ~ .htu-step-card {
+  border-left-color: var(--accent-primary);
+}
+
+/* Gradient top accent on hover */
+.htu-step-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-primary), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.htu-step-card:hover::before {
+  opacity: 1;
+}
+
+/* ---- Step number ---- */
+.htu-step-number {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  font-size: 2.5rem;
+  font-weight: 900;
+  font-family: 'Geist Mono', monospace;
+  color: var(--stroke-strong);
+  line-height: 1;
+  letter-spacing: -2px;
+  transition: color 0.3s ease;
+  user-select: none;
+}
+
+.htu-step-card:hover .htu-step-number {
+  color: var(--accent-primary-80);
+}
+
+/* ---- Icon ---- */
+.htu-step-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--accent-primary-80);
+  border: 1px solid var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-primary);
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.htu-step-card:hover .htu-step-icon {
+  background: var(--accent-primary);
+  color: #fff;
+  box-shadow: 0 8px 24px var(--accent-primary-80);
+  transform: scale(1.05);
+}
+
+/* ---- Step title ---- */
+.htu-step-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 10px;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  transition: color 0.3s ease;
+}
+
+.htu-step-card:hover .htu-step-title {
+  color: var(--accent-primary);
+}
+
+/* ---- Step description ---- */
+.htu-step-desc {
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin: 0;
+  flex: 1;
+}
+
+/* ---- Connector (visual) ---- */
+.htu-connector {
+  display: none; /* used only in specific layouts if needed */
+}
+
+/* ---- Entrance Keyframes ---- */
+@keyframes htuFadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1100px) {
+  .htu-steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .htu-step-card:nth-child(2) {
+    border-right: 1px solid var(--stroke);
+  }
+  .htu-step-card:nth-child(2):hover {
+    border-right-color: var(--accent-primary);
+  }
+}
+
+@media (max-width: 700px) {
+  .how-to-use-section {
+    padding: 50px 0 60px;
+  }
+
+  .htu-inner {
+    padding: 0 20px;
+  }
+
+  .htu-header {
+    margin-bottom: 40px;
+  }
+
+  .htu-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .htu-step-card {
+    border-right: 1px solid var(--stroke) !important;
+    border-bottom: none;
+    padding: 28px 24px;
+  }
+
+  .htu-step-card:last-child {
+    border-bottom: 1px solid var(--stroke);
+  }
+
+  .htu-step-number {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .htu-title  { font-size: 1.6rem; }
+  .htu-step-card { padding: 22px 18px; }
+}

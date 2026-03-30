@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" width="1056" height="816">
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  <rect width="1056" height="816" fill="url(#blueGrad)" />
+  <!-- Outer Border -->
+  <rect x="20" y="20" width="1016" height="776" fill="none" stroke="#3b82f6" stroke-width="4" />
+  <rect x="30" y="30" width="996" height="756" fill="none" stroke="#60a5fa" stroke-width="1.5" />
+  
+  <!-- Left Side Waves -->
+  <path d="M 0 0 Q 300 408 0 816" fill="none" stroke="#bfdbfe" stroke-width="2" opacity="0.6"/>
+  <path d="M 0 50 Q 350 408 0 766" fill="none" stroke="#93c5fd" stroke-width="1" opacity="0.6"/>
+  <path d="M 0 100 Q 400 408 0 716" fill="none" stroke="#60a5fa" stroke-width="1" opacity="0.5"/>
+  <path d="M 0 150 Q 250 408 0 666" fill="none" stroke="#bfdbfe" stroke-width="1" opacity="0.7"/>
+</svg>

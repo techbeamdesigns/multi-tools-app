@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" width="1056" height="816">
+  <rect width="1056" height="816" fill="#f8faf7" />
+  <!-- Background Pattern -->
+  <pattern id="pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M0 20 L20 0 L40 20 L20 40 Z" fill="none" stroke="#e2e8e0" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1056" height="816" fill="url(#pattern)" />
+  
+  <!-- Header / Footer Bars -->
+  <rect x="40" y="40" width="976" height="4" fill="#3f6244" />
+  <rect x="40" y="772" width="976" height="4" fill="#3f6244" />
+  
+  <!-- Corner Accents -->
+  <path d="M 40 40 L 80 40 L 40 80 Z" fill="#3f6244" />
+  <path d="M 1016 40 L 976 40 L 1016 80 Z" fill="#3f6244" />
+  <path d="M 40 776 L 80 776 L 40 736 Z" fill="#3f6244" />
+  <path d="M 1016 776 L 976 776 L 1016 736 Z" fill="#3f6244" />
+</svg>

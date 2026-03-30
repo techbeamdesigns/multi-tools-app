@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" width="1056" height="816">
+  <rect width="1056" height="816" fill="#ffffff" />
+  
+  <!-- Guilloche Pattern Background approximation -->
+  <g opacity="0.05" fill="none" stroke="#1e1b4b" stroke-width="1">
+    <circle cx="528" cy="408" r="300" />
+    <circle cx="528" cy="408" r="280" />
+    <circle cx="428" cy="408" r="280" />
+    <circle cx="628" cy="408" r="280" />
+    <circle cx="528" cy="308" r="280" />
+    <circle cx="528" cy="508" r="280" />
+  </g>
+  
+  <!-- Outer Thick Border -->
+  <path d="M 20 20 L 1036 20 L 1036 796 L 20 796 Z" fill="none" stroke="#2e1065" stroke-width="30" />
+  
+  <!-- Inner Thin Border with rounded corners -->
+  <rect x="50" y="50" width="956" height="716" rx="20" fill="none" stroke="#4c1d95" stroke-width="2" />
+  <rect x="58" y="58" width="940" height="700" rx="12" fill="none" stroke="#6d28d9" stroke-width="1" />
+  
+  <!-- Scalloped or Corner Cutouts over thick border -->
+  <circle cx="45" cy="45" r="25" fill="#ffffff" />
+  <circle cx="1011" cy="45" r="25" fill="#ffffff" />
+  <circle cx="45" cy="771" r="25" fill="#ffffff" />
+  <circle cx="1011" cy="771" r="25" fill="#ffffff" />
+</svg>

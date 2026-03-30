@@ -1,0 +1,73 @@
+.related-tools-section {
+  margin-top: 60px;
+  padding-top: 50px;
+  border-top: 1px dashed var(--border-color);
+  width: 100%;
+}
+
+.related-tools-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.related-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.bento-related-card {
+  text-decoration: none !important;
+  color: inherit !important;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  min-height: 180px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.bento-related-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 15px 35px var(--shadow-color);
+  border-color: var(--accent-primary);
+}
+
+.bento-related-card .bento-icon-lg {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px auto;
+  background: var(--accent-1);
+  color: var(--bg-card);
+  transition: transform 0.4s ease;
+}
+
+.bento-related-card:hover .bento-icon-lg {
+  transform: rotate(-10deg) scale(1.1);
+}
+
+/* Base Responsive rules matching Dashboard */
+@media (max-width: 1024px) {
+  .related-bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .related-bento-grid {
+    grid-template-columns: 1fr;
+  }
+  .bento-related-card {
+    min-height: 140px;
+    padding: 20px;
+  }
+}

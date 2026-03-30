@@ -1,0 +1,37 @@
+### 1. Existing SVG Items
+```javascript
+import { generatePrintReadyPDF } from './utils/barcode-pdf/barcodePrintPDF';
+
+// Collect SVGs from the page
+const items = Array.from(document.querySelectorAll('.barcode-item')).map((el, i) => ({
+  id: `item-${i}`,
+  svg: new XMLSerializer().serializeToString(el.querySelector('svg')),
+  label: el.getAttribute('data-label'),
+  copies: 1
+}));
+
+const pdfBlob = await generatePrintReadyPDF({
+  items,
+  page: { format: 'A4', orientation: 'portrait' },
+  layout: { mode: 'rowsCols', rows: 8, cols: 4, gutterMM: 4, paddingMM: 2 },
+  margins: { marginMM: 10, bleedMM: 3 },
+  options: { dpi: 300, vectorPreferred: true, addCropMarks: true, showHumanReadable: true }
+});
+```
+
+### 2. PNG Data URLs
+```javascript
+const pdfBlob = await generatePrintReadyPDF({
+  items: [{ id: 'p1', pngDataUrl: 'data:image/png;base64,...' }],
+  page: { format: 'Letter' },
+  layout: { mode: 'labelSize', labelWidthMM: 38.1, labelHeightMM: 21.2, gutterMM: 0 }
+});
+```
+
+### 3. Value + Type (Dynamic Generation)
+```javascript
+const pdfBlob = await generatePrintReadyPDF({
+  items: [{ id: 'v1', value: '0123456789012', type: 'EAN13', label: 'Milk 1L' }],
+  options: { vectorPreferred: true, showHumanReadable: true }
+});
+```

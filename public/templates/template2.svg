@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 816" width="1056" height="816">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="50%" stop-color="#f3e5ab" />
+      <stop offset="100%" stop-color="#d4af37" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fafafa" />
+      <stop offset="100%" stop-color="#f5f5f5" />
+    </linearGradient>
+  </defs>
+  <rect width="1056" height="816" fill="url(#bgGrad)" />
+  
+  <!-- Outer Gold Border -->
+  <rect x="36" y="36" width="984" height="744" fill="none" stroke="url(#goldGrad)" stroke-width="6" />
+  <!-- Inner Thin Border -->
+  <rect x="46" y="46" width="964" height="724" fill="none" stroke="#d4af37" stroke-width="1" />
+  
+  <!-- Right Side Subtle Waves -->
+  <path d="M 700 36 Q 900 408 700 780" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.2"/>
+  <path d="M 800 36 Q 1000 408 800 780" fill="none" stroke="#d4af37" stroke-width="0.5" opacity="0.3"/>
+</svg>
